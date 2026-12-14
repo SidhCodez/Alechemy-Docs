@@ -16,6 +16,7 @@ landing/node_modules
 landing/.next
 landing/out
 landing/package-lock.json
+*.tsbuildinfo
 
 # issues audit
 issues/
